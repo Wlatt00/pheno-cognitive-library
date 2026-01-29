@@ -1,0 +1,21 @@
+{
+  "name": "Digital Phenotyping Library",
+  "description": "Protocols for static and dynamic plant analysis.",
+  "entities": [
+    {
+      "id": "phenotyping_discriminator_v1",
+      "type": "competency",
+      "path": "competencies/competency_pheno_manager.md"
+    },
+    {
+      "id": "adaptive_segmentation_reflexion",
+      "type": "skill",
+      "path": "skills/skill_segmentation_reflexion.md"
+    },
+    {
+      "id": "detect_reference_vlm_grid",
+      "type": "skill",
+      "path": "skills/skill_reference_vlm_grid.md"
+    }
+  ]
+}
